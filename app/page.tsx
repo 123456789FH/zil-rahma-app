@@ -2415,7 +2415,7 @@ function AboutScreen({ t }: { t: Texts }) {
     <div className="mx-auto max-w-5xl space-y-5">
       <Title
         title={`عن ${t.appName}`}
-        subtitle="الجانب البحثي باختصار: مشكلة المشروع، فكرة الحل، الفئة المستهدفة، والأثر المتوقع."
+       subtitle="لمحة بحثية مختصرة توضّح مشكلة المشروع، وفكرة الحل، والفئة المستهدفة، والأثر المتوقع."."
       />
 
       <div className="grid gap-5 lg:grid-cols-2">
